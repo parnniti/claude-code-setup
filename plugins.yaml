@@ -1,0 +1,12 @@
+# Claude Code marketplaces and plugins.
+# Installed via the native `claude plugin` CLI (idempotent).
+
+marketplaces:
+  - anthropics/claude-plugins-official
+  - juliusbrussee/caveman
+  - mksglu/context-mode
+
+plugins:
+  - context7@claude-plugins-official
+  - caveman@caveman
+  - context-mode@context-mode
